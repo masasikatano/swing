@@ -15,7 +15,7 @@ It decides whether to buy government bonds, a sector security or ETF, or a spot 
 
 ## Related
 
-- Input dashboard shape follows the `macro-rates-monitor` skill (anthropics/financial-services, partner-built/lseg): https://github.com/anthropics/financial-services/blob/main/plugins/partner-built/lseg/skills/macro-rates-monitor/SKILL.md
+- Input dashboard shape follows the `macro-rates-monitor` skill (anthropics/financial-services, partner-built/lseg): https://github.com/anthropics/financial-services/blob/main/plugins/partner-built/lseg/skills/macro-rates-monitor/SKILL.md — the producer is source-agnostic. Without an LSEG entitlement, the `macro_dashboard` Muse skill reproduces the same format from free primary sources (FRED, U.S. Treasury par yield curve, masasikatano/dsbd), with swap spreads reported as unavailable and financial-conditions proxies shown instead.
 - Event calendars are consumed as dated JSON with `asOf`, `timezone`, `events`, and `unconfirmed`, one file per month as `docs/events-YYYY-MM.json` in [masasikatano/calendar](https://github.com/masasikatano/calendar) — for example [events-2026-12.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2026-12.json), [events-2027-01.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2027-01.json), and [events-2027-02.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2027-02.json). The skill loads every month the holding window overlaps, plus the following month for exit setting.
 
 ## Notes
