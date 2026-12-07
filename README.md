@@ -1,0 +1,24 @@
+# swing — Weekly Swing Judgment
+
+A Muse skill that judges a one-week swing trade window from two inputs:
+
+1. a macro and rates dashboard (cycle position, yield curve, real rates, swap spreads)
+2. an event calendar for the window (each event with upside, downside, and swing notes)
+
+It decides whether to buy government bonds, a sector security or ETF, or a spot ETF — or to hold cash — and gives every candidate a buy condition, an invalidation line, an entry window, and an exit deadline inside the window.
+
+## Files
+
+- `SKILL.md` — the judgment method
+- `skill.yaml` — skill metadata
+- `references/output-format.md` — the judgment report format
+
+## Related
+
+- Input dashboard shape follows the `macro-rates-monitor` skill (anthropics/financial-services, partner-built/lseg): https://github.com/anthropics/financial-services/blob/main/plugins/partner-built/lseg/skills/macro-rates-monitor/SKILL.md
+- Event calendars are consumed as dated JSON with `asOf`, `timezone`, `events`, and `unconfirmed`, one file per month as `docs/events-YYYY-MM.json` in [masasikatano/calendar](https://github.com/masasikatano/calendar) — for example [events-2026-12.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2026-12.json), [events-2027-01.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2027-01.json), and [events-2027-02.json](https://github.com/masasikatano/calendar/blob/main/docs/events-2027-02.json). The skill loads every month the holding window overlaps, plus the following month for exit setting.
+
+## Notes
+
+- The skill judges only. It does not place orders and does not size positions unless the user supplies capital, risk tolerance, and existing positions.
+- Unavailable data is reported as unavailable, never as zero or neutral.

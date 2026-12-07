@@ -1,0 +1,5 @@
+name: "weekly_swing_judgment"
+title: "Weekly Swing Judgment"
+description: "Judge a one-week swing trade window from a macro and rates dashboard plus an event calendar, deciding whether to buy bonds, a sector security or ETF, or a spot ETF, or to hold cash."
+category: "Work and knowledge"
+include_in_prompt: false
