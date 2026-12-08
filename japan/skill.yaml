@@ -1,0 +1,5 @@
+name: "japan_swing_judgment"
+title: "Japan Swing Judgment"
+description: "Judge a one-week Japan swing window from a U.S. macro dashboard, the U.S. event calendar, and Japanese levels. Decides index or sector ETF long, -1x inverse ETF short, JGB or gold ETF, or cash. No Japan event calendar, no leveraged ETFs, no single names."
+category: "Work and knowledge"
+include_in_prompt: false

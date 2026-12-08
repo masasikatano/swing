@@ -15,6 +15,9 @@ It decides whether to buy government bonds, a sector security or ETF, or a spot 
 - `day-trade/SKILL.md` — the U.S. day trade judgment method (long index/sector ETFs, short exposure through inverse ETFs, or flat; same-day only)
 - `day-trade/skill.yaml` — day trade skill metadata
 - `day-trade/references/output-format.md` — the day trade report format
+- `japan/SKILL.md` — the Japan swing judgment method (index/sector ETF long, -1x inverse ETF short, JGB/gold ETF, or cash; no Japan event calendar, no leveraged ETFs, no single names)
+- `japan/skill.yaml` — Japan swing skill metadata
+- `japan/references/output-format.md` — the Japan swing report format
 
 ## Related
 
