@@ -9,9 +9,12 @@ It decides whether to buy government bonds, a sector security or ETF, or a spot 
 
 ## Files
 
-- `SKILL.md` — the judgment method
+- `SKILL.md` — the weekly swing judgment method
 - `skill.yaml` — skill metadata
-- `references/output-format.md` — the judgment report format
+- `references/output-format.md` — the weekly judgment report format
+- `day-trade/SKILL.md` — the U.S. day trade judgment method (long index/sector ETFs, short exposure through inverse ETFs, or flat; same-day only)
+- `day-trade/skill.yaml` — day trade skill metadata
+- `day-trade/references/output-format.md` — the day trade report format
 
 ## Related
 
@@ -21,4 +24,5 @@ It decides whether to buy government bonds, a sector security or ETF, or a spot 
 ## Notes
 
 - The skill judges only. It does not place orders and does not size positions unless the user supplies capital, risk tolerance, and existing positions.
+- The day trade skill shares the macro dashboard and calendar inputs, adds overnight/premarket context and the ustick Potent Scan, and never holds leveraged or inverse ETFs overnight.
 - Unavailable data is reported as unavailable, never as zero or neutral.

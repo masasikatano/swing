@@ -1,0 +1,5 @@
+name: "us_daytrade_judgment"
+title: "U.S. Day Trade Judgment"
+description: "Judge one U.S. trading day for day trades, including short exposure through inverse ETFs, from a macro dashboard, the day's event calendar, overnight context, and a momentum scan. Decides long, short via inverse ETF, or flat, with entry conditions, invalidation, and time stops."
+category: "Work and knowledge"
+include_in_prompt: false
