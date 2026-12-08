@@ -37,7 +37,7 @@ the gold ETF's currency leg working against the hedge.
 |---|---|---|---|
 | U.S. events pass, yen stable | ...% | Hold the primary candidate | ... |
 | U.S. event surprises hawkish | ...% | Flat before the night, re-judge after | Cash |
-| Yen strengthens sharply | ...% | Inverse ETF on confirmation | 1357 |
+| Yen strengthens sharply | ...% | Inverse ETF on confirmation | 1571 |
 
 Probabilities are labelled subjective and sum to about 100 percent.
 

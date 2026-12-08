@@ -20,8 +20,12 @@ Design premises, decided by the user:
   Japan meetings, Japanese CPI, and Tankan are not inputs; they are
   unmodelled risk absorbed by invalidation lines, and the report says so.
 - **No leveraged ETFs on either side.** Short exposure is -1x inverse
-  ETFs only (1357 Nikkei -1x, 1456 TOPIX -1x). No margin shorting, no
-  -2x, no 2x long.
+  ETFs only: 1571 (Nikkei -1x) and 1457 (TOPIX -1x). The popular inverse
+  tickers 1357 and 1360 (Nikkei) and 1356 and 1368 (TOPIX) are -2x
+  double-inverse products and are prohibited, as are 2x long products
+  (1570, 1568) and margin shorting. Verify the leverage factor of any
+  inverse ticker before naming it; the most liquid inverse ETFs in
+  Japan are the -2x ones.
 - **No single names.** Index ETFs (1321 Nikkei, 1306 TOPIX) and sector
   ETFs only, because single-name earnings dates are not an input.
 - **JGB and gold ETFs are candidates** (2510 domestic bonds, 1540 gold),
@@ -75,10 +79,11 @@ Build candidates in this order and reject with a stated reason.
   on rising JGB yields, exporters on a weak yen, defensives when the
   U.S. calendar is hostile), and only if liquidity passes. Exclude a
   sector when a U.S. binary event lands directly on it.
-- **Inverse ETFs** — 1357 or 1456 for short exposure, matching the index
-  the judgment is short. -1x daily reset decay over one week is small
-  but real in a choppy market; state the holding limit. 1456 is far
-  thinner than 1357; check volume before preferring it.
+- **Inverse ETFs** — 1571 (Nikkei -1x) or 1457 (TOPIX -1x) for short
+  exposure, matching the index the judgment is short. -1x daily reset
+  decay over one week is small but real in a choppy market; state the
+  holding limit. 1457 is far thinner than 1571; check volume before
+  preferring it.
 - **JGB ETF** — 2510, bought only on a falling-yield condition (Japan
   10Y closing below a stated level), never as a yield grab while yields
   trend up. Its volume is thin; liquidity is part of the judgment.
@@ -96,6 +101,16 @@ Build candidates in this order and reject with a stated reason.
 - State the overnight setup in numbers: previous U.S. close, USD/JPY,
   Japan 10Y, Nikkei and TOPIX versus their 200-day averages.
 - Mark unconfirmed items (hearings, filing deadlines) as risk, not fact.
+- Note U.S. after-close earnings that land between a U.S. binary event
+  and the next Tokyo open (for example a 17:00 ET earnings call is
+  07:00 JST, two hours before the Tokyo open). That Tokyo session
+  digests a double gap; conditions are confirmed on its close, not its
+  open.
+- The second Friday of March, June, September, and December is the
+  major SQ (special quotation) day for Nikkei futures and options.
+  This is market mechanics, not a Japan event input: on an SQ day,
+  exclude the opening print from condition confirmation and judge on
+  the close.
 
 ## Step 2 — Pre-window judgment
 
