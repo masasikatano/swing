@@ -50,6 +50,12 @@ Do not judge until the inputs are present or their absence is stated.
 - **Key levels** — previous day high/low/close, premarket high/low, and the
   200-day average deviation for every index or sector candidate, with
   as-of dates.
+- **Candidate prices and levels** — the latest close (or delayed intraday
+  price) and previous day high/low/close for every candidate instrument,
+  including inverse and leveraged ETFs, each with its as-of time. The
+  source does not matter; a candidate whose price cannot be obtained is
+  reported as unavailable, not priced from memory or carried over from a
+  previous run.
 
 Distinguish unavailable from zero. A missing series, a missing price, or an
 unconfirmed event is reported as unavailable or unconfirmed, never as a
